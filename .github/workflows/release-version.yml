@@ -41,7 +41,7 @@ jobs:
       - name: Create or update version PR
         id: version
         if: steps.pending.outputs.found == 'true'
-        uses: changesets/action/version@v2.1.2
+        uses: changesets/action/version@v2.2.0
         with:
           script: pnpm release:version
           commit-message: 'chore(release): version beta packages'
